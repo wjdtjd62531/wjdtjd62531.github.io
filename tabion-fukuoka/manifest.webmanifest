@@ -1,17 +1,32 @@
 {
   "id": "./",
-  "name": "TABION Fukuoka",
+  "name": "TABION",
   "short_name": "TABION",
-  "description": "아이와 함께하는 후쿠오카 여행 일정 · 子どもと楽しむ福岡 · Fukuoka with kids",
+  "description": "일본 여행 일정과 시설 찾기 · 日本の旅の日程と設備 · Trips and facilities in Japan",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "theme_color": "#FFFFFF",
-  "background_color": "#F6F8FC",
+  "background_color": "#FFFFFF",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

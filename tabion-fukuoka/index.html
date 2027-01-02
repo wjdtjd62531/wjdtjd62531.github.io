@@ -2,18 +2,22 @@
 <html lang="ja"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFFFFF">
-<title>TABION · 子どもと楽しむ福岡</title>
-<meta name="description" content="아이와 함께하는 후쿠오카 여행 일정. 수유실·유모차·낮잠 시간을 고려해 일정을 짜고 인터넷 없이도 확인해요. 子ども連れの福岡旅行プランナー。">
+<title>TABION · 日本の旅</title>
+<meta name="description" content="일본에서 갈 곳과 필요한 시설을 찾고 일정을 짜요. 비가 오거나 늦어지면 남은 일정을 다시 맞춰요. 日本の場所と設備を探して、日程を組めます。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TABION">
-<meta property="og:title" content="TABION · 아이와 함께 후쿠오카 | 子どもと楽しむ福岡">
-<meta property="og:description" content="수유·낮잠까지 챙기는 가족 여행 일정. 授乳もお昼寝も、家族のペースで巡る福岡。">
+<meta property="og:title" content="TABION · 일본 여행 | 日本の旅">
+<meta property="og:description" content="갈 곳과 필요한 시설을 찾고, 그날 상황에 맞춰 일정을 바꿔요. 場所と設備を探して、その日に合わせて日程を直せます。">
 <meta property="og:url" content="https://wjdtjd62531.github.io/tabion-fukuoka/">
 <meta property="og:image" content="https://wjdtjd62531.github.io/tabion-fukuoka/og-image.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TABION 로고와 '아이와 함께 후쿠오카' 문구">
+<meta property="og:image:alt" content="TABION">
+<meta name="tabion-web" content="">
+<meta name="tabion-mail" content="">
+<meta name="tabion-feedback" content="">
+<meta name="tabion-changes" content="[]">
 <meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
@@ -21,7 +25,8 @@
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="TABION">
-<script>try{const m=localStorage.getItem('tabion.mode');if(m==='dark'||m!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.mode='dark'}catch{}</script>
+<script>try{const e=localStorage.getItem("tabion.mode");(e==="dark"||e!=="light"&&matchMedia("(prefers-color-scheme:dark)").matches)&&(document.documentElement.dataset.mode="dark");const t=localStorage.getItem("tabion.size");t&&(document.documentElement.dataset.size=t)}catch{}</script>
+<script defer src="data.js"></script><script id="start">const $7031010={fukuoka:{names:["福岡","후쿠오카","Fukuoka","福冈"],zone:"北部九州|북부 규슈|Northern Kyushu|北九州地区"}},$151232f="fukuoka",$e33b207=t=>typeof t?.region=="string"&&/^[a-z][a-z0-9-]{1,39}$/.test(t.region)?t.region:$151232f,$c05c46c=t=>`regions/${t}.js`,$650fa9f=t=>`regions/${t}.more.js`,$23dc0b3=(t,e)=>{try{return window[t].getItem("tabion."+e)}catch{return null}},$8fca8cd=t=>{try{return JSON.parse(t)}catch{return null}},$53d9c91=(t=>Array.isArray(t)?t:[])($8fca8cd($23dc0b3("sessionStorage","skip")));try{sessionStorage.removeItem("tabion.skip")}catch{}const $9a13d7c=(()=>{const t=location.hash.startsWith("#p=")?$8fca8cd((()=>{try{return decodeURIComponent(location.hash.slice(3))}catch{return""}})()):null,e=new URLSearchParams(location.search),s=(e.has("hotel")||e.has("with"))&&$e33b207({region:e.get("region")}),n=$8fca8cd($23dc0b3("localStorage","v1"))?.days,a=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo"}).format(new Date),r=n&&typeof n=="object"?Object.keys(n).filter(o=>/^\d{4}-\d\d-\d\d$/.test(o)&&o>=a).sort()[0]:"";return[t&&$e33b207(t),s,$23dc0b3("sessionStorage","region"),r&&$e33b207(n[r]),$23dc0b3("localStorage","region"),$151232f,...Object.keys($7031010)].find(o=>o&&Object.hasOwn($7031010,o)&&!$53d9c91.includes(o))||$151232f})();function $892797e(){const t=[...$53d9c91,$9a13d7c];if(!Object.keys($7031010).every(e=>t.includes(e))){try{sessionStorage.setItem("tabion.skip",JSON.stringify(t))}catch{return}location.reload()}}const $03b087a=(()=>{try{return!!location.hash||/[?&](with=|hotel=osm-)/.test(location.search)||Object.keys(localStorage).some(t=>/^tabion\.(?!(color|mode|size|skin)$)/.test(t))}catch{return!0}})(),$562d596=/^zh[-_](hant|tw|hk|mo)\b/i.test(new URLSearchParams(location.search).get("lang")||$8fca8cd($23dc0b3("localStorage","v1"))?.lang||navigator.language||"");document.readyState==="loading"&&document.write(`${$562d596?"<script defer src=hant.js><\/script>":""}<script defer src=${$c05c46c($9a13d7c)} onerror=regionMissing()><\/script>${$03b087a?`<script defer src=${$650fa9f($9a13d7c)}><\/script>`:""}`);</script>
 <link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css">
-<script defer src="leaflet.js"></script><script defer src="tabion-ab98ab0e7196.js"></script>
-<body><header></header><nav></nav><main><div class="boot"><img src="logo.png" alt="TABION"></div><noscript>JavaScript를 켜 주세요. · JavaScriptをオンにしてください。 · Please turn on JavaScript.</noscript></main><footer></footer><dialog></dialog><dialog id="tour" class="tour" aria-labelledby="tourTitle"></dialog><div id="status" role="status"></div></body></html>
+<script defer src="family.js"></script><script defer src="availability.js"></script><script defer src="change.js"></script><script defer src="shop.js"></script><script defer src="app.js"></script><script defer src="planner.js"></script><script defer src="pilot.js"></script>
+<body><header></header><nav></nav><main><div class="boot"><b class="wordmark">TABION</b></div><noscript>JavaScript를 켜 주세요. · JavaScriptをオンにしてください。 · Please turn on JavaScript.</noscript></main><footer></footer><dialog></dialog><dialog id="tour" class="tour" aria-labelledby="tourTitle"></dialog><div id="status" role="status"></div></body></html>
